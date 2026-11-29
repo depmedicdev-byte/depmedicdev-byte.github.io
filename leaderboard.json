@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28 21:32 UTC",
+  "generatedAt": "2026-11-29 21:33 UTC",
   "rows": [
     {
       "repo": "sveltejs/svelte",
@@ -303,13 +303,13 @@
     },
     {
       "repo": "webpack/webpack",
-      "workflows": 18,
-      "findings": 41,
-      "e": 26,
+      "workflows": 19,
+      "findings": 42,
+      "e": 27,
       "w": 10,
       "i": 5,
       "ruleHits": {
-        "deprecated-action": 26,
+        "deprecated-action": 27,
         "fetch-depth-zero": 3,
         "matrix-overcommit": 2,
         "missing-timeout": 1,
@@ -318,9 +318,9 @@
         "missing-concurrency": 1,
         "stale-cache-key": 5
       },
-      "perRun": 2.37,
-      "monthly": 2131,
-      "score": 5.03
+      "perRun": 2.62,
+      "monthly": 2362,
+      "score": 4.92
     },
     {
       "repo": "facebook/react",
