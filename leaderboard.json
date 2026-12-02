@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01 04:26 UTC",
+  "generatedAt": "2026-12-02 12:16 UTC",
   "rows": [
     {
       "repo": "sveltejs/svelte",
@@ -507,22 +507,22 @@
     },
     {
       "repo": "prisma/prisma",
-      "workflows": 17,
-      "findings": 65,
-      "e": 26,
-      "w": 32,
-      "i": 7,
+      "workflows": 18,
+      "findings": 71,
+      "e": 28,
+      "w": 35,
+      "i": 8,
       "ruleHits": {
         "missing-cache": 2,
-        "deprecated-action": 26,
-        "missing-timeout": 28,
-        "fetch-depth-zero": 6,
+        "deprecated-action": 28,
+        "missing-timeout": 31,
+        "fetch-depth-zero": 7,
         "missing-concurrency": 2,
         "artifact-no-retention": 1
       },
-      "perRun": 2.69,
-      "monthly": 2419,
-      "score": 6.68
+      "perRun": 2.88,
+      "monthly": 2592,
+      "score": 6.83
     },
     {
       "repo": "remix-run/react-router",
