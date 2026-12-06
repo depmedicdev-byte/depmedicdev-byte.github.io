@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05 21:45 UTC",
+  "generatedAt": "2026-12-06 21:38 UTC",
   "rows": [
     {
       "repo": "nestjs/nest",
@@ -654,24 +654,25 @@
     {
       "repo": "pnpm/pnpm",
       "workflows": 31,
-      "findings": 168,
-      "e": 71,
-      "w": 77,
+      "findings": 173,
+      "e": 73,
+      "w": 80,
       "i": 20,
       "ruleHits": {
-        "deprecated-action": 71,
-        "missing-timeout": 67,
+        "deprecated-action": 73,
+        "missing-timeout": 69,
         "always-run-on-pr": 3,
         "matrix-overcommit": 6,
         "missing-cache": 2,
         "stale-cache-key": 2,
         "artifact-no-retention": 10,
         "fetch-depth-zero": 3,
-        "fail-fast-true": 4
+        "fail-fast-true": 4,
+        "expensive-runner": 1
       },
-      "perRun": 0.83,
-      "monthly": 749,
-      "score": 9.68
+      "perRun": 1.47,
+      "monthly": 1325,
+      "score": 9.97
     },
     {
       "repo": "parcel-bundler/parcel",
