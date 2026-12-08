@@ -60,7 +60,7 @@
   "url": "https://depmedicdev-byte.github.io/leaderboard.html",
   "creator": { "@type": "Organization", "name": "depmedic" },
   "license": "https://opensource.org/licenses/MIT",
-  "dateModified": "2026-12-06"
+  "dateModified": "2026-12-08"
 }
 </script>
 </head>
@@ -78,7 +78,7 @@
   (per-job pricing). Workflow YAML re-fetched from each repo every day.
 </p>
 <p class="meta">
-  Last updated <strong>2026-12-06 21:38 UTC</strong> &middot;
+  Last updated <strong>2026-12-08 03:21 UTC</strong> &middot;
   <a href="/leaderboard.json">raw data (JSON)</a> &middot;
   <a href="/scan.html">scan your own repo</a> &middot;
   <a href="/benchmarks.html">original 20-repo report</a>
@@ -95,26 +95,26 @@
 
 <div class="stats">
   <div class="stat"><div class="label">Repos ranked</div><div class="val">40</div></div>
-  <div class="stat"><div class="label">Workflows scanned</div><div class="val">609</div></div>
-  <div class="stat"><div class="label">Total findings</div><div class="val">2,977</div></div>
-  <div class="stat"><div class="label">Modeled $/mo combined</div><div class="val">$101,435</div></div>
+  <div class="stat"><div class="label">Workflows scanned</div><div class="val">612</div></div>
+  <div class="stat"><div class="label">Total findings</div><div class="val">2,993</div></div>
+  <div class="stat"><div class="label">Modeled $/mo combined</div><div class="val">$101,953</div></div>
 </div>
 
 <div class="toplist">
   <div class="card best">
     <h3>Cleanest 5 (lowest score)</h3>
-    <ol><li>nestjs/nest <code>1.75</code></li><li>TanStack/query <code>2.00</code></li><li>gatsbyjs/gatsby <code>2.00</code></li><li>storybookjs/storybook <code>2.52</code></li><li>mui/material-ui <code>2.60</code></li></ol>
+    <ol><li>nestjs/nest <code>1.75</code></li><li>TanStack/query <code>2.00</code></li><li>gatsbyjs/gatsby <code>2.00</code></li><li>mui/material-ui <code>2.60</code></li><li>storybookjs/storybook <code>2.61</code></li></ol>
   </div>
   <div class="card worst">
     <h3>Most findings per workflow (highest score)</h3>
-    <ol><li>remix-run/remix <code>25.88</code></li><li>microsoft/TypeScript <code>14.61</code></li><li>swc-project/swc <code>13.26</code></li><li>biomejs/biome <code>13.11</code></li><li>axios/axios <code>13.00</code></li></ol>
+    <ol><li>remix-run/remix <code>25.88</code></li><li>microsoft/TypeScript <code>14.61</code></li><li>axios/axios <code>13.63</code></li><li>swc-project/swc <code>13.38</code></li><li>biomejs/biome <code>13.11</code></li></ol>
   </div>
 </div>
 
 <h2>Top rules across all repos</h2>
 <table>
   <thead><tr><th>Rule</th><th class="right">Hits</th></tr></thead>
-  <tbody><tr><td><code>missing-timeout</code></td><td class="right">1058</td></tr><tr><td><code>deprecated-action</code></td><td class="right">698</td></tr><tr><td><code>missing-cache</code></td><td class="right">332</td></tr><tr><td><code>artifact-no-retention</code></td><td class="right">183</td></tr><tr><td><code>missing-concurrency</code></td><td class="right">167</td></tr></tbody>
+  <tbody><tr><td><code>missing-timeout</code></td><td class="right">1063</td></tr><tr><td><code>deprecated-action</code></td><td class="right">703</td></tr><tr><td><code>missing-cache</code></td><td class="right">338</td></tr><tr><td><code>artifact-no-retention</code></td><td class="right">183</td></tr><tr><td><code>missing-concurrency</code></td><td class="right">167</td></tr></tbody>
 </table>
 
 <h2>Full ranking (sorted by hygiene score)</h2>
@@ -165,18 +165,7 @@
       <td class="right">$58</td>
     </tr><tr>
       <td class="right">4</td>
-      <td><span class="trend same">-</span></td>
-      <td><a href="https://github.com/storybookjs/storybook" rel="noopener">storybookjs/storybook</a>
-          &middot; <a href="/scan.html#r=storybookjs%2Fstorybook&m=8&d=30" title="re-scan in browser">scan</a></td>
-      <td class="right"><strong>2.52</strong></td>
-      <td class="right">22</td>
-      <td class="right">59</td>
-      <td class="right">0/52/7</td>
-      <td class="right">$2.37</td>
-      <td class="right">$2,131</td>
-    </tr><tr>
-      <td class="right">5</td>
-      <td><span class="trend same">-</span></td>
+      <td><span class="trend up">&uarr;1</span></td>
       <td><a href="https://github.com/mui/material-ui" rel="noopener">mui/material-ui</a>
           &middot; <a href="/scan.html#r=mui%2Fmaterial-ui&m=8&d=30" title="re-scan in browser">scan</a></td>
       <td class="right"><strong>2.60</strong></td>
@@ -185,6 +174,17 @@
       <td class="right">9/22/6</td>
       <td class="right">$0.83</td>
       <td class="right">$749</td>
+    </tr><tr>
+      <td class="right">5</td>
+      <td><span class="trend down">&darr;1</span></td>
+      <td><a href="https://github.com/storybookjs/storybook" rel="noopener">storybookjs/storybook</a>
+          &middot; <a href="/scan.html#r=storybookjs%2Fstorybook&m=8&d=30" title="re-scan in browser">scan</a></td>
+      <td class="right"><strong>2.61</strong></td>
+      <td class="right">22</td>
+      <td class="right">61</td>
+      <td class="right">0/54/7</td>
+      <td class="right">$2.56</td>
+      <td class="right">$2,304</td>
     </tr><tr>
       <td class="right">6</td>
       <td><span class="trend same">-</span></td>
@@ -264,7 +264,18 @@
       <td class="right">$979</td>
     </tr><tr>
       <td class="right">13</td>
-      <td><span class="trend same">-</span></td>
+      <td><span class="trend up">&uarr;1</span></td>
+      <td><a href="https://github.com/vercel/next.js" rel="noopener">vercel/next.js</a>
+          &middot; <a href="/scan.html#r=vercel%2Fnext.js&m=8&d=30" title="re-scan in browser">scan</a></td>
+      <td class="right"><strong>4.38</strong></td>
+      <td class="right">30</td>
+      <td class="right">118</td>
+      <td class="right">10/95/13</td>
+      <td class="right">$3.39</td>
+      <td class="right">$3,053</td>
+    </tr><tr>
+      <td class="right">14</td>
+      <td><span class="trend down">&darr;1</span></td>
       <td><a href="https://github.com/vitejs/vite" rel="noopener">vitejs/vite</a>
           &middot; <a href="/scan.html#r=vitejs%2Fvite&m=8&d=30" title="re-scan in browser">scan</a></td>
       <td class="right"><strong>4.42</strong></td>
@@ -273,17 +284,6 @@
       <td class="right">10/26/3</td>
       <td class="right">$1.22</td>
       <td class="right">$1,094</td>
-    </tr><tr>
-      <td class="right">14</td>
-      <td><span class="trend same">-</span></td>
-      <td><a href="https://github.com/vercel/next.js" rel="noopener">vercel/next.js</a>
-          &middot; <a href="/scan.html#r=vercel%2Fnext.js&m=8&d=30" title="re-scan in browser">scan</a></td>
-      <td class="right"><strong>4.47</strong></td>
-      <td class="right">29</td>
-      <td class="right">116</td>
-      <td class="right">10/93/13</td>
-      <td class="right">$3.26</td>
-      <td class="right">$2,938</td>
     </tr><tr>
       <td class="right">15</td>
       <td><span class="trend same">-</span></td>
@@ -297,18 +297,7 @@
       <td class="right">$2,362</td>
     </tr><tr>
       <td class="right">16</td>
-      <td><span class="trend same">-</span></td>
-      <td><a href="https://github.com/webpack/webpack" rel="noopener">webpack/webpack</a>
-          &middot; <a href="/scan.html#r=webpack%2Fwebpack&m=8&d=30" title="re-scan in browser">scan</a></td>
-      <td class="right"><strong>4.92</strong></td>
-      <td class="right">19</td>
-      <td class="right">42</td>
-      <td class="right">27/10/5</td>
-      <td class="right">$2.75</td>
-      <td class="right">$2,477</td>
-    </tr><tr>
-      <td class="right">17</td>
-      <td><span class="trend same">-</span></td>
+      <td><span class="trend up">&uarr;1</span></td>
       <td><a href="https://github.com/vuejs/core" rel="noopener">vuejs/core</a>
           &middot; <a href="/scan.html#r=vuejs%2Fcore&m=8&d=30" title="re-scan in browser">scan</a></td>
       <td class="right"><strong>4.94</strong></td>
@@ -317,6 +306,17 @@
       <td class="right">9/17/1</td>
       <td class="right">$0.83</td>
       <td class="right">$749</td>
+    </tr><tr>
+      <td class="right">17</td>
+      <td><span class="trend down">&darr;1</span></td>
+      <td><a href="https://github.com/webpack/webpack" rel="noopener">webpack/webpack</a>
+          &middot; <a href="/scan.html#r=webpack%2Fwebpack&m=8&d=30" title="re-scan in browser">scan</a></td>
+      <td class="right"><strong>5.08</strong></td>
+      <td class="right">19</td>
+      <td class="right">43</td>
+      <td class="right">28/10/5</td>
+      <td class="right">$2.82</td>
+      <td class="right">$2,534</td>
     </tr><tr>
       <td class="right">18</td>
       <td><span class="trend same">-</span></td>
@@ -366,12 +366,12 @@
       <td><span class="trend same">-</span></td>
       <td><a href="https://github.com/electron/electron" rel="noopener">electron/electron</a>
           &middot; <a href="/scan.html#r=electron%2Felectron&m=8&d=30" title="re-scan in browser">scan</a></td>
-      <td class="right"><strong>5.91</strong></td>
-      <td class="right">57</td>
-      <td class="right">227</td>
-      <td class="right">67/112/48</td>
-      <td class="right">$3.65</td>
-      <td class="right">$3,283</td>
+      <td class="right"><strong>5.88</strong></td>
+      <td class="right">58</td>
+      <td class="right">229</td>
+      <td class="right">68/113/48</td>
+      <td class="right">$3.71</td>
+      <td class="right">$3,341</td>
     </tr><tr>
       <td class="right">23</td>
       <td><span class="trend same">-</span></td>
@@ -476,10 +476,10 @@
       <td><span class="trend same">-</span></td>
       <td><a href="https://github.com/microsoft/playwright" rel="noopener">microsoft/playwright</a>
           &middot; <a href="/scan.html#r=microsoft%2Fplaywright&m=8&d=30" title="re-scan in browser">scan</a></td>
-      <td class="right"><strong>8.69</strong></td>
-      <td class="right">26</td>
-      <td class="right">136</td>
-      <td class="right">46/86/4</td>
+      <td class="right"><strong>8.67</strong></td>
+      <td class="right">27</td>
+      <td class="right">140</td>
+      <td class="right">48/88/4</td>
       <td class="right">$4.42</td>
       <td class="right">$3,974</td>
     </tr><tr>
@@ -517,18 +517,7 @@
       <td class="right">$691</td>
     </tr><tr>
       <td class="right">36</td>
-      <td><span class="trend same">-</span></td>
-      <td><a href="https://github.com/axios/axios" rel="noopener">axios/axios</a>
-          &middot; <a href="/scan.html#r=axios%2Faxios&m=8&d=30" title="re-scan in browser">scan</a></td>
-      <td class="right"><strong>13.00</strong></td>
-      <td class="right">8</td>
-      <td class="right">62</td>
-      <td class="right">21/41/0</td>
-      <td class="right">$0.06</td>
-      <td class="right">$58</td>
-    </tr><tr>
-      <td class="right">37</td>
-      <td><span class="trend same">-</span></td>
+      <td><span class="trend up">&uarr;1</span></td>
       <td><a href="https://github.com/biomejs/biome" rel="noopener">biomejs/biome</a>
           &middot; <a href="/scan.html#r=biomejs%2Fbiome&m=8&d=30" title="re-scan in browser">scan</a></td>
       <td class="right"><strong>13.11</strong></td>
@@ -538,16 +527,27 @@
       <td class="right">$0.51</td>
       <td class="right">$461</td>
     </tr><tr>
-      <td class="right">38</td>
-      <td><span class="trend same">-</span></td>
+      <td class="right">37</td>
+      <td><span class="trend up">&uarr;1</span></td>
       <td><a href="https://github.com/swc-project/swc" rel="noopener">swc-project/swc</a>
           &middot; <a href="/scan.html#r=swc-project%2Fswc&m=8&d=30" title="re-scan in browser">scan</a></td>
-      <td class="right"><strong>13.26</strong></td>
+      <td class="right"><strong>13.38</strong></td>
       <td class="right">17</td>
-      <td class="right">136</td>
-      <td class="right">48/75/13</td>
-      <td class="right">$3.84</td>
-      <td class="right">$3,456</td>
+      <td class="right">138</td>
+      <td class="right">48/77/13</td>
+      <td class="right">$3.97</td>
+      <td class="right">$3,571</td>
+    </tr><tr>
+      <td class="right">38</td>
+      <td><span class="trend down">&darr;2</span></td>
+      <td><a href="https://github.com/axios/axios" rel="noopener">axios/axios</a>
+          &middot; <a href="/scan.html#r=axios%2Faxios&m=8&d=30" title="re-scan in browser">scan</a></td>
+      <td class="right"><strong>13.63</strong></td>
+      <td class="right">8</td>
+      <td class="right">65</td>
+      <td class="right">22/43/0</td>
+      <td class="right">$0.06</td>
+      <td class="right">$58</td>
     </tr><tr>
       <td class="right">39</td>
       <td><span class="trend same">-</span></td>
