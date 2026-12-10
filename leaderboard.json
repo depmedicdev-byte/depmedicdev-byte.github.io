@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09 00:33 UTC",
+  "generatedAt": "2026-12-10 04:54 UTC",
   "rows": [
     {
       "repo": "nestjs/nest",
@@ -406,19 +406,19 @@
         "matrix-overcommit": 1,
         "stale-cache-key": 1
       },
-      "perRun": 6.98,
-      "monthly": 6278,
+      "perRun": 7.04,
+      "monthly": 6336,
       "score": 5.35
     },
     {
       "repo": "electron/electron",
-      "workflows": 58,
-      "findings": 229,
+      "workflows": 59,
+      "findings": 232,
       "e": 68,
-      "w": 113,
+      "w": 116,
       "i": 48,
       "ruleHits": {
-        "missing-timeout": 90,
+        "missing-timeout": 93,
         "deprecated-action": 68,
         "artifact-no-retention": 8,
         "fetch-depth-zero": 40,
@@ -426,9 +426,9 @@
         "missing-concurrency": 13,
         "stale-cache-key": 1
       },
-      "perRun": 3.71,
-      "monthly": 3341,
-      "score": 5.88
+      "perRun": 3.9,
+      "monthly": 3514,
+      "score": 5.83
     },
     {
       "repo": "lodash/lodash",
