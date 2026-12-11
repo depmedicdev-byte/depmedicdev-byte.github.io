@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10 04:54 UTC",
+  "generatedAt": "2026-12-11 06:57 UTC",
   "rows": [
     {
       "repo": "nestjs/nest",
@@ -307,13 +307,13 @@
     },
     {
       "repo": "webpack/webpack",
-      "workflows": 19,
-      "findings": 43,
-      "e": 28,
+      "workflows": 20,
+      "findings": 44,
+      "e": 29,
       "w": 10,
       "i": 5,
       "ruleHits": {
-        "deprecated-action": 28,
+        "deprecated-action": 29,
         "fetch-depth-zero": 3,
         "matrix-overcommit": 2,
         "missing-timeout": 1,
@@ -322,9 +322,9 @@
         "missing-concurrency": 1,
         "stale-cache-key": 5
       },
-      "perRun": 2.82,
-      "monthly": 2534,
-      "score": 5.08
+      "perRun": 2.88,
+      "monthly": 2592,
+      "score": 4.97
     },
     {
       "repo": "facebook/react",
@@ -654,16 +654,16 @@
     },
     {
       "repo": "pnpm/pnpm",
-      "workflows": 31,
-      "findings": 173,
-      "e": 73,
-      "w": 80,
+      "workflows": 32,
+      "findings": 175,
+      "e": 74,
+      "w": 81,
       "i": 20,
       "ruleHits": {
-        "deprecated-action": 73,
+        "deprecated-action": 74,
         "missing-timeout": 69,
         "always-run-on-pr": 3,
-        "matrix-overcommit": 6,
+        "matrix-overcommit": 7,
         "missing-cache": 2,
         "stale-cache-key": 2,
         "artifact-no-retention": 10,
@@ -673,7 +673,7 @@
       },
       "perRun": 1.47,
       "monthly": 1325,
-      "score": 9.97
+      "score": 9.78
     },
     {
       "repo": "parcel-bundler/parcel",
@@ -756,25 +756,24 @@
     },
     {
       "repo": "microsoft/TypeScript",
-      "workflows": 9,
-      "findings": 85,
-      "e": 25,
-      "w": 53,
-      "i": 7,
+      "workflows": 8,
+      "findings": 82,
+      "e": 24,
+      "w": 52,
+      "i": 6,
       "ruleHits": {
         "missing-cache": 20,
-        "missing-timeout": 28,
-        "deprecated-action": 25,
+        "missing-timeout": 27,
+        "deprecated-action": 24,
         "missing-concurrency": 3,
         "artifact-no-retention": 1,
         "matrix-overcommit": 2,
         "fail-fast-true": 3,
-        "always-run-on-pr": 2,
-        "fetch-depth-zero": 1
+        "always-run-on-pr": 2
       },
-      "perRun": 1.54,
-      "monthly": 1382,
-      "score": 14.61
+      "perRun": 1.47,
+      "monthly": 1325,
+      "score": 15.88
     },
     {
       "repo": "remix-run/remix",
