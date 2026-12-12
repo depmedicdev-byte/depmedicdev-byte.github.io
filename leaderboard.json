@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11 06:57 UTC",
+  "generatedAt": "2026-12-12 06:56 UTC",
   "rows": [
     {
       "repo": "nestjs/nest",
@@ -261,6 +261,25 @@
       "score": 4.42
     },
     {
+      "repo": "eslint/eslint",
+      "workflows": 11,
+      "findings": 56,
+      "e": 0,
+      "w": 51,
+      "i": 5,
+      "ruleHits": {
+        "missing-cache": 19,
+        "missing-concurrency": 7,
+        "missing-timeout": 23,
+        "matrix-overcommit": 2,
+        "fail-fast-true": 2,
+        "always-run-on-pr": 3
+      },
+      "perRun": 1.92,
+      "monthly": 1728,
+      "score": 4.86
+    },
+    {
       "repo": "npm/cli",
       "workflows": 27,
       "findings": 136,
@@ -345,25 +364,6 @@
       "perRun": 17.15,
       "monthly": 15437,
       "score": 5.12
-    },
-    {
-      "repo": "eslint/eslint",
-      "workflows": 10,
-      "findings": 55,
-      "e": 0,
-      "w": 50,
-      "i": 5,
-      "ruleHits": {
-        "missing-cache": 19,
-        "missing-concurrency": 7,
-        "missing-timeout": 22,
-        "matrix-overcommit": 2,
-        "fail-fast-true": 2,
-        "always-run-on-pr": 3
-      },
-      "perRun": 1.86,
-      "monthly": 1670,
-      "score": 5.25
     },
     {
       "repo": "nuxt/nuxt",
@@ -655,25 +655,25 @@
     {
       "repo": "pnpm/pnpm",
       "workflows": 32,
-      "findings": 175,
+      "findings": 171,
       "e": 74,
-      "w": 81,
-      "i": 20,
+      "w": 80,
+      "i": 17,
       "ruleHits": {
         "deprecated-action": 74,
-        "missing-timeout": 69,
+        "missing-timeout": 68,
         "always-run-on-pr": 3,
         "matrix-overcommit": 7,
         "missing-cache": 2,
         "stale-cache-key": 2,
         "artifact-no-retention": 10,
         "fetch-depth-zero": 3,
-        "fail-fast-true": 4,
+        "fail-fast-true": 1,
         "expensive-runner": 1
       },
       "perRun": 1.47,
       "monthly": 1325,
-      "score": 9.78
+      "score": 9.7
     },
     {
       "repo": "parcel-bundler/parcel",
