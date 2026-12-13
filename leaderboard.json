@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12 06:56 UTC",
+  "generatedAt": "2026-12-13 05:30 UTC",
   "rows": [
     {
       "repo": "nestjs/nest",
@@ -367,15 +367,15 @@
     },
     {
       "repo": "nuxt/nuxt",
-      "workflows": 24,
-      "findings": 77,
-      "e": 27,
+      "workflows": 25,
+      "findings": 78,
+      "e": 28,
       "w": 43,
       "i": 7,
       "ruleHits": {
         "missing-concurrency": 17,
         "missing-timeout": 20,
-        "deprecated-action": 27,
+        "deprecated-action": 28,
         "artifact-no-retention": 1,
         "expensive-runner": 1,
         "fetch-depth-zero": 2,
@@ -383,16 +383,16 @@
         "stale-cache-key": 3,
         "fail-fast-true": 4
       },
-      "perRun": 2.88,
-      "monthly": 2592,
-      "score": 5.31
+      "perRun": 2.94,
+      "monthly": 2650,
+      "score": 5.22
     },
     {
       "repo": "nodejs/node",
       "workflows": 47,
-      "findings": 169,
+      "findings": 170,
       "e": 44,
-      "w": 114,
+      "w": 115,
       "i": 11,
       "ruleHits": {
         "missing-timeout": 71,
@@ -400,15 +400,15 @@
         "deprecated-action": 44,
         "artifact-no-retention": 7,
         "fail-fast-true": 1,
-        "missing-concurrency": 8,
+        "missing-concurrency": 9,
         "fetch-depth-zero": 3,
         "expensive-runner": 1,
         "matrix-overcommit": 1,
         "stale-cache-key": 1
       },
-      "perRun": 7.04,
-      "monthly": 6336,
-      "score": 5.35
+      "perRun": 6.85,
+      "monthly": 6163,
+      "score": 5.37
     },
     {
       "repo": "electron/electron",
