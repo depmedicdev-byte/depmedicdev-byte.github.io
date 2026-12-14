@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13 05:30 UTC",
+  "generatedAt": "2026-12-14 04:49 UTC",
   "rows": [
     {
       "repo": "nestjs/nest",
@@ -327,23 +327,23 @@
     {
       "repo": "webpack/webpack",
       "workflows": 20,
-      "findings": 44,
+      "findings": 45,
       "e": 29,
-      "w": 10,
+      "w": 11,
       "i": 5,
       "ruleHits": {
         "deprecated-action": 29,
         "fetch-depth-zero": 3,
         "matrix-overcommit": 2,
-        "missing-timeout": 1,
+        "missing-timeout": 2,
         "always-run-on-pr": 2,
         "missing-cache": 1,
         "missing-concurrency": 1,
         "stale-cache-key": 5
       },
-      "perRun": 2.88,
-      "monthly": 2592,
-      "score": 4.97
+      "perRun": 3.14,
+      "monthly": 2822,
+      "score": 5.03
     },
     {
       "repo": "facebook/react",
@@ -406,8 +406,8 @@
         "matrix-overcommit": 1,
         "stale-cache-key": 1
       },
-      "perRun": 6.85,
-      "monthly": 6163,
+      "perRun": 6.91,
+      "monthly": 6221,
       "score": 5.37
     },
     {
