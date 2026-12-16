@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16 06:55 UTC",
+  "generatedAt": "2026-12-16 22:02 UTC",
   "rows": [
     {
       "repo": "nestjs/nest",
@@ -391,12 +391,12 @@
     {
       "repo": "nodejs/node",
       "workflows": 46,
-      "findings": 166,
+      "findings": 167,
       "e": 43,
-      "w": 112,
+      "w": 113,
       "i": 11,
       "ruleHits": {
-        "missing-timeout": 70,
+        "missing-timeout": 71,
         "missing-cache": 30,
         "deprecated-action": 43,
         "artifact-no-retention": 7,
@@ -407,9 +407,9 @@
         "matrix-overcommit": 1,
         "stale-cache-key": 1
       },
-      "perRun": 6.85,
-      "monthly": 6163,
-      "score": 5.36
+      "perRun": 6.91,
+      "monthly": 6221,
+      "score": 5.38
     },
     {
       "repo": "electron/electron",
@@ -509,25 +509,6 @@
       "score": 6.5
     },
     {
-      "repo": "prisma/prisma",
-      "workflows": 18,
-      "findings": 76,
-      "e": 30,
-      "w": 38,
-      "i": 8,
-      "ruleHits": {
-        "missing-cache": 2,
-        "deprecated-action": 30,
-        "missing-timeout": 34,
-        "fetch-depth-zero": 7,
-        "missing-concurrency": 2,
-        "artifact-no-retention": 1
-      },
-      "perRun": 3.07,
-      "monthly": 2765,
-      "score": 7.33
-    },
-    {
       "repo": "remix-run/react-router",
       "workflows": 19,
       "findings": 129,
@@ -547,6 +528,25 @@
       "perRun": 3.78,
       "monthly": 3398,
       "score": 7.47
+    },
+    {
+      "repo": "prisma/prisma",
+      "workflows": 18,
+      "findings": 78,
+      "e": 31,
+      "w": 39,
+      "i": 8,
+      "ruleHits": {
+        "missing-cache": 2,
+        "deprecated-action": 31,
+        "missing-timeout": 35,
+        "fetch-depth-zero": 7,
+        "missing-concurrency": 2,
+        "artifact-no-retention": 1
+      },
+      "perRun": 3.14,
+      "monthly": 2822,
+      "score": 7.56
     },
     {
       "repo": "sequelize/sequelize",
