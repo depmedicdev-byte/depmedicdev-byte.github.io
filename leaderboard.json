@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18 18:39 UTC",
+  "generatedAt": "2026-12-19 18:06 UTC",
   "rows": [
     {
       "repo": "nestjs/nest",
@@ -275,8 +275,8 @@
         "fail-fast-true": 2,
         "always-run-on-pr": 3
       },
-      "perRun": 1.92,
-      "monthly": 1728,
+      "perRun": 1.79,
+      "monthly": 1613,
       "score": 4.86
     },
     {
@@ -614,12 +614,12 @@
     {
       "repo": "microsoft/playwright",
       "workflows": 28,
-      "findings": 151,
+      "findings": 150,
       "e": 51,
-      "w": 95,
+      "w": 94,
       "i": 5,
       "ruleHits": {
-        "missing-concurrency": 7,
+        "missing-concurrency": 6,
         "missing-cache": 33,
         "missing-timeout": 40,
         "deprecated-action": 51,
@@ -630,7 +630,7 @@
       },
       "perRun": 4.74,
       "monthly": 4262,
-      "score": 8.95
+      "score": 8.91
     },
     {
       "repo": "rollup/rollup",
