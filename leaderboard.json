@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21 21:57 UTC",
+  "generatedAt": "2026-12-22 20:13 UTC",
   "rows": [
     {
       "repo": "nestjs/nest",
@@ -34,29 +34,14 @@
       "score": 2
     },
     {
-      "repo": "gatsbyjs/gatsby",
-      "workflows": 1,
-      "findings": 2,
-      "e": 0,
-      "w": 2,
-      "i": 0,
-      "ruleHits": {
-        "pinned-action-sha": 1,
-        "missing-timeout": 1
-      },
-      "perRun": 0.06,
-      "monthly": 58,
-      "score": 2
-    },
-    {
       "repo": "storybookjs/storybook",
       "workflows": 26,
-      "findings": 64,
+      "findings": 66,
       "e": 0,
-      "w": 56,
+      "w": 58,
       "i": 8,
       "ruleHits": {
-        "missing-cache": 15,
+        "missing-cache": 17,
         "missing-timeout": 35,
         "stale-cache-key": 1,
         "missing-concurrency": 5,
@@ -67,7 +52,23 @@
       },
       "perRun": 2.75,
       "monthly": 2477,
-      "score": 2.31
+      "score": 2.38
+    },
+    {
+      "repo": "gatsbyjs/gatsby",
+      "workflows": 2,
+      "findings": 5,
+      "e": 0,
+      "w": 5,
+      "i": 0,
+      "ruleHits": {
+        "missing-cache": 1,
+        "missing-timeout": 3,
+        "pinned-action-sha": 1
+      },
+      "perRun": 0.19,
+      "monthly": 173,
+      "score": 2.5
     },
     {
       "repo": "mui/material-ui",
@@ -345,6 +346,27 @@
       "score": 5.12
     },
     {
+      "repo": "nuxt/nuxt",
+      "workflows": 25,
+      "findings": 76,
+      "e": 28,
+      "w": 41,
+      "i": 7,
+      "ruleHits": {
+        "missing-concurrency": 17,
+        "missing-timeout": 20,
+        "deprecated-action": 28,
+        "artifact-no-retention": 1,
+        "expensive-runner": 1,
+        "fetch-depth-zero": 2,
+        "stale-cache-key": 3,
+        "fail-fast-true": 4
+      },
+      "perRun": 2.94,
+      "monthly": 2650,
+      "score": 5.14
+    },
+    {
       "repo": "webpack/webpack",
       "workflows": 20,
       "findings": 48,
@@ -364,28 +386,6 @@
       },
       "perRun": 3.01,
       "monthly": 2707,
-      "score": 5.22
-    },
-    {
-      "repo": "nuxt/nuxt",
-      "workflows": 25,
-      "findings": 78,
-      "e": 28,
-      "w": 43,
-      "i": 7,
-      "ruleHits": {
-        "missing-concurrency": 17,
-        "missing-timeout": 20,
-        "deprecated-action": 28,
-        "artifact-no-retention": 1,
-        "expensive-runner": 1,
-        "fetch-depth-zero": 2,
-        "matrix-overcommit": 2,
-        "stale-cache-key": 3,
-        "fail-fast-true": 4
-      },
-      "perRun": 2.94,
-      "monthly": 2650,
       "score": 5.22
     },
     {
@@ -410,6 +410,22 @@
       "perRun": 6.91,
       "monthly": 6221,
       "score": 5.32
+    },
+    {
+      "repo": "jestjs/jest",
+      "workflows": 12,
+      "findings": 38,
+      "e": 14,
+      "w": 24,
+      "i": 0,
+      "ruleHits": {
+        "missing-timeout": 20,
+        "deprecated-action": 14,
+        "missing-permissions": 4
+      },
+      "perRun": 1.28,
+      "monthly": 1152,
+      "score": 5.5
     },
     {
       "repo": "electron/electron",
@@ -450,23 +466,6 @@
       "perRun": 0.64,
       "monthly": 576,
       "score": 6.06
-    },
-    {
-      "repo": "jestjs/jest",
-      "workflows": 11,
-      "findings": 40,
-      "e": 14,
-      "w": 26,
-      "i": 0,
-      "ruleHits": {
-        "missing-timeout": 20,
-        "deprecated-action": 14,
-        "matrix-overcommit": 2,
-        "missing-permissions": 4
-      },
-      "perRun": 1.47,
-      "monthly": 1325,
-      "score": 6.18
     },
     {
       "repo": "ReactiveX/rxjs",
