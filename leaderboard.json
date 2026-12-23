@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 20:13 UTC",
+  "generatedAt": "2026-12-23 19:47 UTC",
   "rows": [
     {
       "repo": "nestjs/nest",
@@ -55,22 +55,6 @@
       "score": 2.38
     },
     {
-      "repo": "gatsbyjs/gatsby",
-      "workflows": 2,
-      "findings": 5,
-      "e": 0,
-      "w": 5,
-      "i": 0,
-      "ruleHits": {
-        "missing-cache": 1,
-        "missing-timeout": 3,
-        "pinned-action-sha": 1
-      },
-      "perRun": 0.19,
-      "monthly": 173,
-      "score": 2.5
-    },
-    {
       "repo": "mui/material-ui",
       "workflows": 20,
       "findings": 37,
@@ -123,6 +107,21 @@
       },
       "perRun": 0,
       "monthly": 0,
+      "score": 3
+    },
+    {
+      "repo": "gatsbyjs/gatsby",
+      "workflows": 1,
+      "findings": 3,
+      "e": 0,
+      "w": 3,
+      "i": 0,
+      "ruleHits": {
+        "missing-cache": 1,
+        "missing-timeout": 2
+      },
+      "perRun": 0.13,
+      "monthly": 115,
       "score": 3
     },
     {
@@ -326,26 +325,6 @@
       "score": 5.05
     },
     {
-      "repo": "facebook/react",
-      "workflows": 26,
-      "findings": 143,
-      "e": 0,
-      "w": 123,
-      "i": 20,
-      "ruleHits": {
-        "missing-concurrency": 7,
-        "missing-timeout": 68,
-        "missing-cache": 37,
-        "artifact-no-retention": 20,
-        "stale-cache-key": 3,
-        "pinned-action-sha": 4,
-        "matrix-overcommit": 4
-      },
-      "perRun": 17.15,
-      "monthly": 15437,
-      "score": 5.12
-    },
-    {
       "repo": "nuxt/nuxt",
       "workflows": 25,
       "findings": 76,
@@ -369,14 +348,14 @@
     {
       "repo": "webpack/webpack",
       "workflows": 20,
-      "findings": 48,
+      "findings": 49,
       "e": 30,
-      "w": 11,
+      "w": 12,
       "i": 7,
       "ruleHits": {
         "deprecated-action": 30,
         "fetch-depth-zero": 3,
-        "matrix-overcommit": 2,
+        "matrix-overcommit": 3,
         "missing-timeout": 2,
         "always-run-on-pr": 2,
         "missing-cache": 1,
@@ -384,9 +363,9 @@
         "stale-cache-key": 5,
         "fail-fast-true": 2
       },
-      "perRun": 3.01,
-      "monthly": 2707,
-      "score": 5.22
+      "perRun": 3.58,
+      "monthly": 3226,
+      "score": 5.28
     },
     {
       "repo": "nodejs/node",
@@ -410,22 +389,6 @@
       "perRun": 6.91,
       "monthly": 6221,
       "score": 5.32
-    },
-    {
-      "repo": "jestjs/jest",
-      "workflows": 12,
-      "findings": 38,
-      "e": 14,
-      "w": 24,
-      "i": 0,
-      "ruleHits": {
-        "missing-timeout": 20,
-        "deprecated-action": 14,
-        "missing-permissions": 4
-      },
-      "perRun": 1.28,
-      "monthly": 1152,
-      "score": 5.5
     },
     {
       "repo": "electron/electron",
@@ -508,6 +471,25 @@
       "score": 6.5
     },
     {
+      "repo": "jestjs/jest",
+      "workflows": 12,
+      "findings": 55,
+      "e": 18,
+      "w": 33,
+      "i": 4,
+      "ruleHits": {
+        "missing-timeout": 24,
+        "deprecated-action": 18,
+        "fetch-depth-zero": 4,
+        "missing-permissions": 3,
+        "missing-cache": 5,
+        "missing-concurrency": 1
+      },
+      "perRun": 1.54,
+      "monthly": 1382,
+      "score": 7.42
+    },
+    {
       "repo": "remix-run/react-router",
       "workflows": 19,
       "findings": 134,
@@ -587,8 +569,8 @@
         "fail-fast-true": 2,
         "missing-concurrency": 1
       },
-      "perRun": 21.89,
-      "monthly": 19699,
+      "perRun": 20.93,
+      "monthly": 18835,
       "score": 8.05
     },
     {
@@ -675,6 +657,26 @@
       "perRun": 1.47,
       "monthly": 1325,
       "score": 9.61
+    },
+    {
+      "repo": "facebook/react",
+      "workflows": 26,
+      "findings": 191,
+      "e": 51,
+      "w": 120,
+      "i": 20,
+      "ruleHits": {
+        "missing-concurrency": 7,
+        "missing-timeout": 69,
+        "missing-cache": 37,
+        "deprecated-action": 51,
+        "artifact-no-retention": 20,
+        "stale-cache-key": 3,
+        "matrix-overcommit": 4
+      },
+      "perRun": 17.41,
+      "monthly": 15667,
+      "score": 10.88
     },
     {
       "repo": "parcel-bundler/parcel",
