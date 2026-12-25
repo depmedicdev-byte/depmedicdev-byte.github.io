@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24 19:48 UTC",
+  "generatedAt": "2026-12-25 19:35 UTC",
   "rows": [
     {
       "repo": "nestjs/nest",
@@ -531,23 +531,22 @@
     },
     {
       "repo": "sequelize/sequelize",
-      "workflows": 9,
-      "findings": 45,
+      "workflows": 8,
+      "findings": 39,
       "e": 13,
-      "w": 30,
+      "w": 24,
       "i": 2,
       "ruleHits": {
         "missing-timeout": 20,
         "deprecated-action": 13,
         "fetch-depth-zero": 2,
-        "missing-permissions": 5,
-        "missing-concurrency": 2,
         "expensive-runner": 1,
-        "matrix-overcommit": 2
+        "matrix-overcommit": 2,
+        "missing-concurrency": 1
       },
-      "perRun": 5.18,
-      "monthly": 4666,
-      "score": 7.78
+      "perRun": 4.8,
+      "monthly": 4320,
+      "score": 8
     },
     {
       "repo": "denoland/deno",
