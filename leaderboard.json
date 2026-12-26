@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25 19:35 UTC",
+  "generatedAt": "2026-12-26 18:40 UTC",
   "rows": [
     {
       "repo": "nestjs/nest",
@@ -370,14 +370,14 @@
     {
       "repo": "nodejs/node",
       "workflows": 46,
-      "findings": 164,
-      "e": 43,
+      "findings": 165,
+      "e": 44,
       "w": 110,
       "i": 11,
       "ruleHits": {
         "missing-timeout": 71,
         "missing-cache": 27,
-        "deprecated-action": 43,
+        "deprecated-action": 44,
         "artifact-no-retention": 7,
         "fail-fast-true": 1,
         "missing-concurrency": 9,
@@ -388,7 +388,7 @@
       },
       "perRun": 6.91,
       "monthly": 6221,
-      "score": 5.32
+      "score": 5.38
     },
     {
       "repo": "electron/electron",
@@ -484,8 +484,8 @@
         "missing-cache": 5,
         "missing-concurrency": 1
       },
-      "perRun": 1.6,
-      "monthly": 1440,
+      "perRun": 1.66,
+      "monthly": 1498,
       "score": 6.92
     },
     {
@@ -530,25 +530,6 @@
       "score": 7.74
     },
     {
-      "repo": "sequelize/sequelize",
-      "workflows": 8,
-      "findings": 39,
-      "e": 13,
-      "w": 24,
-      "i": 2,
-      "ruleHits": {
-        "missing-timeout": 20,
-        "deprecated-action": 13,
-        "fetch-depth-zero": 2,
-        "expensive-runner": 1,
-        "matrix-overcommit": 2,
-        "missing-concurrency": 1
-      },
-      "perRun": 4.8,
-      "monthly": 4320,
-      "score": 8
-    },
-    {
       "repo": "denoland/deno",
       "workflows": 11,
       "findings": 97,
@@ -589,6 +570,26 @@
       "perRun": 0.45,
       "monthly": 403,
       "score": 8.2
+    },
+    {
+      "repo": "sequelize/sequelize",
+      "workflows": 8,
+      "findings": 46,
+      "e": 12,
+      "w": 32,
+      "i": 2,
+      "ruleHits": {
+        "missing-timeout": 21,
+        "deprecated-action": 12,
+        "fetch-depth-zero": 2,
+        "missing-cache": 7,
+        "expensive-runner": 1,
+        "matrix-overcommit": 2,
+        "missing-concurrency": 1
+      },
+      "perRun": 5.25,
+      "monthly": 4723,
+      "score": 8.63
     },
     {
       "repo": "microsoft/playwright",
