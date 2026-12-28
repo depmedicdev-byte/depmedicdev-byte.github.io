@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27 18:43 UTC",
+  "generatedAt": "2026-12-28 23:39 UTC",
   "rows": [
     {
       "repo": "nestjs/nest",
@@ -20,39 +20,40 @@
     {
       "repo": "TanStack/query",
       "workflows": 4,
-      "findings": 9,
+      "findings": 10,
       "e": 0,
-      "w": 7,
+      "w": 8,
       "i": 2,
       "ruleHits": {
         "missing-timeout": 6,
+        "missing-cache": 1,
         "fetch-depth-zero": 2,
         "missing-concurrency": 1
       },
       "perRun": 0.38,
       "monthly": 346,
-      "score": 2
+      "score": 2.25
     },
     {
       "repo": "storybookjs/storybook",
       "workflows": 26,
-      "findings": 66,
+      "findings": 63,
       "e": 0,
-      "w": 58,
-      "i": 8,
+      "w": 56,
+      "i": 7,
       "ruleHits": {
         "missing-cache": 17,
-        "missing-timeout": 35,
+        "missing-timeout": 33,
         "stale-cache-key": 1,
         "missing-concurrency": 5,
-        "wide-trigger": 3,
+        "wide-trigger": 2,
         "fetch-depth-zero": 3,
         "fail-fast-true": 1,
         "always-run-on-pr": 1
       },
-      "perRun": 2.75,
-      "monthly": 2477,
-      "score": 2.38
+      "perRun": 2.62,
+      "monthly": 2362,
+      "score": 2.29
     },
     {
       "repo": "mui/material-ui",
@@ -320,8 +321,8 @@
         "fail-fast-true": 2,
         "always-run-on-pr": 3
       },
-      "perRun": 1.98,
-      "monthly": 1786,
+      "perRun": 2.05,
+      "monthly": 1843,
       "score": 5.05
     },
     {
@@ -386,8 +387,8 @@
         "matrix-overcommit": 1,
         "stale-cache-key": 1
       },
-      "perRun": 6.91,
-      "monthly": 6221,
+      "perRun": 7.04,
+      "monthly": 6336,
       "score": 5.38
     },
     {
@@ -472,21 +473,21 @@
     },
     {
       "repo": "jestjs/jest",
-      "workflows": 13,
-      "findings": 54,
-      "e": 19,
-      "w": 31,
+      "workflows": 14,
+      "findings": 56,
+      "e": 20,
+      "w": 32,
       "i": 4,
       "ruleHits": {
-        "missing-timeout": 25,
-        "deprecated-action": 19,
+        "missing-timeout": 26,
+        "deprecated-action": 20,
         "fetch-depth-zero": 4,
         "missing-cache": 5,
         "missing-concurrency": 1
       },
       "perRun": 1.66,
       "monthly": 1498,
-      "score": 6.92
+      "score": 6.71
     },
     {
       "repo": "prisma/prisma",
@@ -530,6 +531,26 @@
       "score": 7.74
     },
     {
+      "repo": "sequelize/sequelize",
+      "workflows": 10,
+      "findings": 53,
+      "e": 14,
+      "w": 37,
+      "i": 2,
+      "ruleHits": {
+        "missing-timeout": 24,
+        "deprecated-action": 14,
+        "fetch-depth-zero": 2,
+        "missing-cache": 8,
+        "expensive-runner": 1,
+        "matrix-overcommit": 2,
+        "missing-concurrency": 2
+      },
+      "perRun": 4.35,
+      "monthly": 3917,
+      "score": 8
+    },
+    {
       "repo": "denoland/deno",
       "workflows": 11,
       "findings": 97,
@@ -570,26 +591,6 @@
       "perRun": 0.45,
       "monthly": 403,
       "score": 8.2
-    },
-    {
-      "repo": "sequelize/sequelize",
-      "workflows": 8,
-      "findings": 46,
-      "e": 12,
-      "w": 32,
-      "i": 2,
-      "ruleHits": {
-        "missing-timeout": 21,
-        "deprecated-action": 12,
-        "fetch-depth-zero": 2,
-        "missing-cache": 7,
-        "expensive-runner": 1,
-        "matrix-overcommit": 2,
-        "missing-concurrency": 1
-      },
-      "perRun": 4.16,
-      "monthly": 3744,
-      "score": 8.63
     },
     {
       "repo": "microsoft/playwright",
