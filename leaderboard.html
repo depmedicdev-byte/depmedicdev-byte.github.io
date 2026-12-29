@@ -60,7 +60,7 @@
   "url": "https://depmedicdev-byte.github.io/leaderboard.html",
   "creator": { "@type": "Organization", "name": "depmedic" },
   "license": "https://opensource.org/licenses/MIT",
-  "dateModified": "2026-12-28"
+  "dateModified": "2026-12-29"
 }
 </script>
 </head>
@@ -78,7 +78,7 @@
   (per-job pricing). Workflow YAML re-fetched from each repo every day.
 </p>
 <p class="meta">
-  Last updated <strong>2026-12-28 23:39 UTC</strong> &middot;
+  Last updated <strong>2026-12-29 21:04 UTC</strong> &middot;
   <a href="/leaderboard.json">raw data (JSON)</a> &middot;
   <a href="/scan.html">scan your own repo</a> &middot;
   <a href="/benchmarks.html">original 20-repo report</a>
@@ -95,15 +95,15 @@
 
 <div class="stats">
   <div class="stat"><div class="label">Repos ranked</div><div class="val">40</div></div>
-  <div class="stat"><div class="label">Workflows scanned</div><div class="val">631</div></div>
-  <div class="stat"><div class="label">Total findings</div><div class="val">3,097</div></div>
-  <div class="stat"><div class="label">Modeled $/mo combined</div><div class="val">$102,817</div></div>
+  <div class="stat"><div class="label">Workflows scanned</div><div class="val">634</div></div>
+  <div class="stat"><div class="label">Total findings</div><div class="val">3,104</div></div>
+  <div class="stat"><div class="label">Modeled $/mo combined</div><div class="val">$102,932</div></div>
 </div>
 
 <div class="toplist">
   <div class="card best">
     <h3>Cleanest 5 (lowest score)</h3>
-    <ol><li>nestjs/nest <code>0.88</code></li><li>TanStack/query <code>2.25</code></li><li>storybookjs/storybook <code>2.29</code></li><li>mui/material-ui <code>2.60</code></li><li>fastify/fastify <code>2.65</code></li></ol>
+    <ol><li>nestjs/nest <code>0.88</code></li><li>TanStack/query <code>2.10</code></li><li>storybookjs/storybook <code>2.29</code></li><li>mui/material-ui <code>2.60</code></li><li>fastify/fastify <code>2.65</code></li></ol>
   </div>
   <div class="card worst">
     <h3>Most findings per workflow (highest score)</h3>
@@ -114,7 +114,7 @@
 <h2>Top rules across all repos</h2>
 <table>
   <thead><tr><th>Rule</th><th class="right">Hits</th></tr></thead>
-  <tbody><tr><td><code>missing-timeout</code></td><td class="right">1086</td></tr><tr><td><code>deprecated-action</code></td><td class="right">771</td></tr><tr><td><code>missing-cache</code></td><td class="right">360</td></tr><tr><td><code>artifact-no-retention</code></td><td class="right">184</td></tr><tr><td><code>missing-concurrency</code></td><td class="right">167</td></tr></tbody>
+  <tbody><tr><td><code>missing-timeout</code></td><td class="right">1088</td></tr><tr><td><code>deprecated-action</code></td><td class="right">773</td></tr><tr><td><code>missing-cache</code></td><td class="right">361</td></tr><tr><td><code>artifact-no-retention</code></td><td class="right">184</td></tr><tr><td><code>missing-concurrency</code></td><td class="right">167</td></tr></tbody>
 </table>
 
 <h2>Full ranking (sorted by hygiene score)</h2>
@@ -146,12 +146,12 @@
       <td><span class="trend same">-</span></td>
       <td><a href="https://github.com/TanStack/query" rel="noopener">TanStack/query</a>
           &middot; <a href="/scan.html#r=TanStack%2Fquery&m=8&d=30" title="re-scan in browser">scan</a></td>
-      <td class="right"><strong>2.25</strong></td>
-      <td class="right">4</td>
-      <td class="right">10</td>
-      <td class="right">0/8/2</td>
-      <td class="right">$0.38</td>
-      <td class="right">$346</td>
+      <td class="right"><strong>2.10</strong></td>
+      <td class="right">5</td>
+      <td class="right">12</td>
+      <td class="right">0/9/3</td>
+      <td class="right">$0.58</td>
+      <td class="right">$518</td>
     </tr><tr>
       <td class="right">3</td>
       <td><span class="trend same">-</span></td>
@@ -410,15 +410,26 @@
       <td><span class="trend same">-</span></td>
       <td><a href="https://github.com/prisma/prisma" rel="noopener">prisma/prisma</a>
           &middot; <a href="/scan.html#r=prisma%2Fprisma&m=8&d=30" title="re-scan in browser">scan</a></td>
-      <td class="right"><strong>7.63</strong></td>
-      <td class="right">19</td>
-      <td class="right">83</td>
-      <td class="right">33/42/8</td>
-      <td class="right">$3.33</td>
-      <td class="right">$2,995</td>
+      <td class="right"><strong>7.42</strong></td>
+      <td class="right">20</td>
+      <td class="right">85</td>
+      <td class="right">34/42/9</td>
+      <td class="right">$3.39</td>
+      <td class="right">$3,053</td>
     </tr><tr>
       <td class="right">27</td>
-      <td><span class="trend same">-</span></td>
+      <td><span class="trend up">&uarr;3</span></td>
+      <td><a href="https://github.com/expressjs/express" rel="noopener">expressjs/express</a>
+          &middot; <a href="/scan.html#r=expressjs%2Fexpress&m=8&d=30" title="re-scan in browser">scan</a></td>
+      <td class="right"><strong>7.67</strong></td>
+      <td class="right">6</td>
+      <td class="right">29</td>
+      <td class="right">9/18/2</td>
+      <td class="right">$0.45</td>
+      <td class="right">$403</td>
+    </tr><tr>
+      <td class="right">28</td>
+      <td><span class="trend down">&darr;1</span></td>
       <td><a href="https://github.com/remix-run/react-router" rel="noopener">remix-run/react-router</a>
           &middot; <a href="/scan.html#r=remix-run%2Freact-router&m=8&d=30" title="re-scan in browser">scan</a></td>
       <td class="right"><strong>7.74</strong></td>
@@ -428,18 +439,18 @@
       <td class="right">$3.84</td>
       <td class="right">$3,456</td>
     </tr><tr>
-      <td class="right">28</td>
-      <td><span class="trend up">&uarr;2</span></td>
+      <td class="right">29</td>
+      <td><span class="trend down">&darr;1</span></td>
       <td><a href="https://github.com/sequelize/sequelize" rel="noopener">sequelize/sequelize</a>
           &middot; <a href="/scan.html#r=sequelize%2Fsequelize&m=8&d=30" title="re-scan in browser">scan</a></td>
       <td class="right"><strong>8.00</strong></td>
       <td class="right">10</td>
       <td class="right">53</td>
       <td class="right">14/37/2</td>
-      <td class="right">$4.35</td>
-      <td class="right">$3,917</td>
+      <td class="right">$4.22</td>
+      <td class="right">$3,802</td>
     </tr><tr>
-      <td class="right">29</td>
+      <td class="right">30</td>
       <td><span class="trend down">&darr;1</span></td>
       <td><a href="https://github.com/denoland/deno" rel="noopener">denoland/deno</a>
           &middot; <a href="/scan.html#r=denoland%2Fdeno&m=8&d=30" title="re-scan in browser">scan</a></td>
@@ -449,17 +460,6 @@
       <td class="right">0/80/17</td>
       <td class="right">$20.93</td>
       <td class="right">$18,835</td>
-    </tr><tr>
-      <td class="right">30</td>
-      <td><span class="trend down">&darr;1</span></td>
-      <td><a href="https://github.com/expressjs/express" rel="noopener">expressjs/express</a>
-          &middot; <a href="/scan.html#r=expressjs%2Fexpress&m=8&d=30" title="re-scan in browser">scan</a></td>
-      <td class="right"><strong>8.20</strong></td>
-      <td class="right">5</td>
-      <td class="right">26</td>
-      <td class="right">8/16/2</td>
-      <td class="right">$0.45</td>
-      <td class="right">$403</td>
     </tr><tr>
       <td class="right">31</td>
       <td><span class="trend same">-</span></td>

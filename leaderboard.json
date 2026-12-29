@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28 23:39 UTC",
+  "generatedAt": "2026-12-29 21:04 UTC",
   "rows": [
     {
       "repo": "nestjs/nest",
@@ -19,20 +19,21 @@
     },
     {
       "repo": "TanStack/query",
-      "workflows": 4,
-      "findings": 10,
+      "workflows": 5,
+      "findings": 12,
       "e": 0,
-      "w": 8,
-      "i": 2,
+      "w": 9,
+      "i": 3,
       "ruleHits": {
-        "missing-timeout": 6,
+        "missing-timeout": 7,
+        "fail-fast-true": 1,
         "missing-cache": 1,
         "fetch-depth-zero": 2,
         "missing-concurrency": 1
       },
-      "perRun": 0.38,
-      "monthly": 346,
-      "score": 2.25
+      "perRun": 0.58,
+      "monthly": 518,
+      "score": 2.1
     },
     {
       "repo": "storybookjs/storybook",
@@ -491,22 +492,41 @@
     },
     {
       "repo": "prisma/prisma",
-      "workflows": 19,
-      "findings": 83,
-      "e": 33,
+      "workflows": 20,
+      "findings": 85,
+      "e": 34,
       "w": 42,
-      "i": 8,
+      "i": 9,
       "ruleHits": {
         "missing-cache": 3,
-        "deprecated-action": 33,
+        "deprecated-action": 34,
         "missing-timeout": 37,
-        "fetch-depth-zero": 7,
+        "fetch-depth-zero": 8,
         "missing-concurrency": 2,
         "artifact-no-retention": 1
       },
-      "perRun": 3.33,
-      "monthly": 2995,
-      "score": 7.63
+      "perRun": 3.39,
+      "monthly": 3053,
+      "score": 7.42
+    },
+    {
+      "repo": "expressjs/express",
+      "workflows": 6,
+      "findings": 29,
+      "e": 9,
+      "w": 18,
+      "i": 2,
+      "ruleHits": {
+        "missing-cache": 5,
+        "missing-timeout": 9,
+        "deprecated-action": 9,
+        "matrix-overcommit": 2,
+        "missing-concurrency": 2,
+        "always-run-on-pr": 2
+      },
+      "perRun": 0.45,
+      "monthly": 403,
+      "score": 7.67
     },
     {
       "repo": "remix-run/react-router",
@@ -546,8 +566,8 @@
         "matrix-overcommit": 2,
         "missing-concurrency": 2
       },
-      "perRun": 4.35,
-      "monthly": 3917,
+      "perRun": 4.22,
+      "monthly": 3802,
       "score": 8
     },
     {
@@ -572,25 +592,6 @@
       "perRun": 20.93,
       "monthly": 18835,
       "score": 8.05
-    },
-    {
-      "repo": "expressjs/express",
-      "workflows": 5,
-      "findings": 26,
-      "e": 8,
-      "w": 16,
-      "i": 2,
-      "ruleHits": {
-        "missing-cache": 4,
-        "missing-timeout": 8,
-        "deprecated-action": 8,
-        "matrix-overcommit": 2,
-        "missing-concurrency": 2,
-        "always-run-on-pr": 2
-      },
-      "perRun": 0.45,
-      "monthly": 403,
-      "score": 8.2
     },
     {
       "repo": "microsoft/playwright",
