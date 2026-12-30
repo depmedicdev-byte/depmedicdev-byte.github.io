@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 21:04 UTC",
+  "generatedAt": "2026-12-30 23:32 UTC",
   "rows": [
     {
       "repo": "nestjs/nest",
@@ -348,28 +348,6 @@
       "score": 5.14
     },
     {
-      "repo": "webpack/webpack",
-      "workflows": 20,
-      "findings": 49,
-      "e": 30,
-      "w": 12,
-      "i": 7,
-      "ruleHits": {
-        "deprecated-action": 30,
-        "fetch-depth-zero": 3,
-        "matrix-overcommit": 3,
-        "missing-timeout": 2,
-        "always-run-on-pr": 2,
-        "missing-cache": 1,
-        "missing-concurrency": 1,
-        "stale-cache-key": 5,
-        "fail-fast-true": 2
-      },
-      "perRun": 3.58,
-      "monthly": 3226,
-      "score": 5.28
-    },
-    {
       "repo": "nodejs/node",
       "workflows": 46,
       "findings": 165,
@@ -391,6 +369,28 @@
       "perRun": 7.04,
       "monthly": 6336,
       "score": 5.38
+    },
+    {
+      "repo": "webpack/webpack",
+      "workflows": 20,
+      "findings": 50,
+      "e": 31,
+      "w": 12,
+      "i": 7,
+      "ruleHits": {
+        "deprecated-action": 31,
+        "fetch-depth-zero": 3,
+        "matrix-overcommit": 3,
+        "missing-timeout": 2,
+        "always-run-on-pr": 2,
+        "missing-cache": 1,
+        "missing-concurrency": 1,
+        "stale-cache-key": 5,
+        "fail-fast-true": 2
+      },
+      "perRun": 3.65,
+      "monthly": 3283,
+      "score": 5.42
     },
     {
       "repo": "electron/electron",
@@ -639,12 +639,12 @@
     {
       "repo": "pnpm/pnpm",
       "workflows": 32,
-      "findings": 170,
-      "e": 73,
+      "findings": 171,
+      "e": 74,
       "w": 80,
       "i": 17,
       "ruleHits": {
-        "deprecated-action": 73,
+        "deprecated-action": 74,
         "missing-timeout": 68,
         "always-run-on-pr": 3,
         "matrix-overcommit": 7,
@@ -657,7 +657,7 @@
       },
       "perRun": 1.47,
       "monthly": 1325,
-      "score": 9.61
+      "score": 9.7
     },
     {
       "repo": "facebook/react",
