@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30 23:32 UTC",
+  "generatedAt": "2026-12-31 20:47 UTC",
   "rows": [
     {
       "repo": "nestjs/nest",
@@ -34,27 +34,6 @@
       "perRun": 0.58,
       "monthly": 518,
       "score": 2.1
-    },
-    {
-      "repo": "storybookjs/storybook",
-      "workflows": 26,
-      "findings": 63,
-      "e": 0,
-      "w": 56,
-      "i": 7,
-      "ruleHits": {
-        "missing-cache": 17,
-        "missing-timeout": 33,
-        "stale-cache-key": 1,
-        "missing-concurrency": 5,
-        "wide-trigger": 2,
-        "fetch-depth-zero": 3,
-        "fail-fast-true": 1,
-        "always-run-on-pr": 1
-      },
-      "perRun": 2.62,
-      "monthly": 2362,
-      "score": 2.29
     },
     {
       "repo": "mui/material-ui",
@@ -373,24 +352,24 @@
     {
       "repo": "webpack/webpack",
       "workflows": 20,
-      "findings": 50,
-      "e": 31,
-      "w": 12,
-      "i": 7,
+      "findings": 53,
+      "e": 32,
+      "w": 13,
+      "i": 8,
       "ruleHits": {
-        "deprecated-action": 31,
+        "deprecated-action": 32,
         "fetch-depth-zero": 3,
         "matrix-overcommit": 3,
         "missing-timeout": 2,
         "always-run-on-pr": 2,
         "missing-cache": 1,
         "missing-concurrency": 1,
-        "stale-cache-key": 5,
-        "fail-fast-true": 2
+        "stale-cache-key": 6,
+        "fail-fast-true": 3
       },
       "perRun": 3.65,
       "monthly": 3283,
-      "score": 5.42
+      "score": 5.65
     },
     {
       "repo": "electron/electron",
@@ -453,6 +432,28 @@
       "perRun": 2.5,
       "monthly": 2246,
       "score": 6.27
+    },
+    {
+      "repo": "storybookjs/storybook",
+      "workflows": 26,
+      "findings": 99,
+      "e": 36,
+      "w": 56,
+      "i": 7,
+      "ruleHits": {
+        "missing-cache": 17,
+        "missing-timeout": 33,
+        "deprecated-action": 36,
+        "stale-cache-key": 1,
+        "missing-concurrency": 5,
+        "wide-trigger": 2,
+        "fetch-depth-zero": 3,
+        "fail-fast-true": 1,
+        "always-run-on-pr": 1
+      },
+      "perRun": 2.62,
+      "monthly": 2362,
+      "score": 6.44
     },
     {
       "repo": "sveltejs/svelte",
@@ -595,24 +596,24 @@
     },
     {
       "repo": "microsoft/playwright",
-      "workflows": 28,
-      "findings": 150,
-      "e": 51,
+      "workflows": 29,
+      "findings": 151,
+      "e": 52,
       "w": 94,
       "i": 5,
       "ruleHits": {
         "missing-concurrency": 6,
         "missing-cache": 33,
         "missing-timeout": 40,
-        "deprecated-action": 51,
+        "deprecated-action": 52,
         "matrix-overcommit": 9,
         "missing-permissions": 6,
         "artifact-no-retention": 3,
         "fetch-depth-zero": 2
       },
-      "perRun": 4.74,
-      "monthly": 4262,
-      "score": 8.91
+      "perRun": 4.8,
+      "monthly": 4320,
+      "score": 8.71
     },
     {
       "repo": "rollup/rollup",
