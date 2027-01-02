@@ -69,7 +69,7 @@
   4 vCPU, and so on - private repos only; public repos are free. Once your team
   starts pushing past <strong>~50,000 minutes/month</strong>, third-party runner
   providers can drop the per-minute cost by 50-90% with a one-line
-  <code>runs-on:</code> change. This page compares six of them. Pricing was
+  <code>runs-on:</code> change. This page compares seven of them. Pricing was
   pulled from each provider's public docs as of <strong>April 2026</strong>;
   always verify on the provider's site before signing.
 </p>
@@ -157,6 +157,16 @@
       <td>Standard, fast</td>
       <td>No - their cloud</td>
       <td>Y Combinator-backed. "2x faster, 50% cheaper" is their claim. Drop-in.</td>
+    </tr>
+    <tr>
+      <td><a href="https://zipline.fast/"><strong>Zipline</strong></a><br/><a class="cta" href="https://zipline.fast/pricing">Sign up</a></td>
+      <td class="price">$0.002</td>
+      <td class="price">$0.004</td>
+      <td>~67% cheaper vs GitHub's $0.006</td>
+      <td>Yes</td>
+      <td>Standard, 500 GiB free / org</td>
+      <td>No - their cloud</td>
+      <td>12,000 free vCPU-minutes a month, billed by the millisecond. Drop-in <code>runs-on: zipline</code>. Linux x64 only.</td>
     </tr>
     <tr>
       <td><strong>GitHub-hosted</strong> <span class="pill">baseline</span></td>
@@ -266,6 +276,7 @@ const ALT = {
   ubicloud:  { label: 'Ubicloud',  perMin: 0.0008 },
   warpbuild: { label: 'WarpBuild', perMin: 0.004 },
   blacksmith:{ label: 'Blacksmith',perMin: 0.004 },
+  zipline:   { label: 'Zipline',   perMin: 0.002 },
 };
 function recalc() {
   const min = Math.max(0, Number(document.getElementById('gmin').value) || 0);
